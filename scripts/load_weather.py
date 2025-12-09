@@ -17,7 +17,7 @@ def load_to_supabase():
  
     df = pd.read_csv(csv_path)
  
-    # Convert timestamps → strings
+    # Convert timestamps -→ strings
     df["time"] = pd.to_datetime(df["time"]).dt.strftime("%Y-%m-%dT%H:%M:%S")
     df["extracted_at"] = pd.to_datetime(df["extracted_at"]).dt.strftime("%Y-%m-%dT%H:%M:%S")
  
